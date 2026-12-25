@@ -13,3 +13,5 @@
   curl -s -x http://127.0.0.1:7899 https://ipinfo.io/json
   curl -s -o /dev/null -w "%{http_code} %{time_total}s\n" -x http://127.0.0.1:7899 https://chatgpt.com/
   ```
+
+- 2026-12-25：已部署本地每日巡检，按多轮实测结果更新候选池。连续两次有效巡检失败才移除，整体异常保留原池。已验证任务注册和清理逻辑，后续观察定时执行。
